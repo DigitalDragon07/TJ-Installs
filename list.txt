@@ -1,0 +1,3 @@
+{
+  "api": "https://github.com/DigitalDragon07/TJ-Installs/raw/refs/heads/main/api.zip"
+}
